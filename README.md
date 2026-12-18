@@ -60,6 +60,24 @@ output/
 └── transcript.srt
 ```
 
+## Example output
+
+The repository includes a complete, synthetic example that contains no real meeting or personal data:
+
+- [Readable Markdown transcript](examples/output/transcript.md)
+- [Structured JSON transcript](examples/output/transcript.json)
+- [Speaker-labelled SRT captions](examples/output/transcript.srt)
+
+Markdown output looks like this:
+
+```markdown
+# Diarized transcript
+
+**[00:00:01] Alice:** Before we choose any tools, I want to understand where the team is losing time.
+
+**[00:00:06] Bob:** The same information is copied between email, the CRM, and our project tracker.
+```
+
 ## Translate speech into English
 
 Whisper's `translate` task produces English text from supported source languages:
