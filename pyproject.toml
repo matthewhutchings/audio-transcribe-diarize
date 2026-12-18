@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "audio-transcribe-diarize"
+version = "0.1.0"
+description = "Local audio/video transcription, optional English translation, and speaker diarization."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Matthew Hutchings" }]
+keywords = ["audio", "transcription", "diarization", "whisper", "speechbrain", "meetily"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+  "faster-whisper>=1.1,<2",
+  "numpy>=1.26,<3",
+  "scikit-learn>=1.4,<2",
+  "speechbrain>=1.0,<2",
+  "torch>=2.2",
+  "torchaudio>=2.2",
+]
+
+[project.optional-dependencies]
+pyannote = ["pyannote.audio>=4.0,<5"]
+dev = ["pytest>=8,<9", "ruff>=0.8,<1"]
+
+[project.scripts]
+audio-transcribe-diarize = "audio_transcribe_diarize.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/matthewhutchings/audio-transcribe-diarize"
+Issues = "https://github.com/matthewhutchings/audio-transcribe-diarize/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/audio_transcribe_diarize"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
