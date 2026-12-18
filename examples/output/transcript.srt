@@ -1,0 +1,23 @@
+1
+00:00:01,200 --> 00:00:05,800
+Alice: Before we choose any tools, I want to understand where the team is losing time.
+
+2
+00:00:06,300 --> 00:00:13,600
+Bob: The same information is copied between email, the CRM, and our project tracker.
+
+3
+00:00:13,700 --> 00:00:18,500
+Bob: Nobody is certain which version is current.
+
+4
+00:00:19,100 --> 00:00:30,300
+Alice: So the first step is discovery: map the workflow, identify the authoritative records, and find the points where decisions disappear.
+
+5
+00:00:31,000 --> 00:00:38,400
+Bob: Then we can decide where automation genuinely helps instead of adding another disconnected system.
+
+6
+00:00:39,000 --> 00:00:47,200
+Alice: Exactly. The goal is not to add AI everywhere. It is to give people the right information and remove avoidable work.

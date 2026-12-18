@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "transcription_model": "large-v3-turbo",
+    "detected_language": "en",
+    "language_probability": 0.997,
+    "task": "transcribe",
+    "source": "example-meeting.wav",
+    "audio": "example-meeting.wav",
+    "diarization_backend": "speechbrain",
+    "num_speakers": 2,
+    "raw_label_mapping": {
+      "0": "Speaker 1",
+      "1": "Speaker 2"
+    },
+    "display_names": {
+      "Speaker 1": "Alice",
+      "Speaker 2": "Bob"
+    },
+    "synthetic_example": true
+  },
+  "segments": [
+    {
+      "id": "segment-0",
+      "start": 1.2,
+      "end": 5.8,
+      "text": "Before we choose any tools, I want to understand where the team is losing time.",
+      "confidence": 0.9631,
+      "speaker": "Speaker 1",
+      "speaker_overlap_seconds": null
+    },
+    {
+      "id": "segment-1",
+      "start": 6.3,
+      "end": 13.6,
+      "text": "The same information is copied between email, the CRM, and our project tracker.",
+      "confidence": 0.9514,
+      "speaker": "Speaker 2",
+      "speaker_overlap_seconds": null
+    },
+    {
+      "id": "segment-2",
+      "start": 13.7,
+      "end": 18.5,
+      "text": "Nobody is certain which version is current.",
+      "confidence": 0.9448,
+      "speaker": "Speaker 2",
+      "speaker_overlap_seconds": null
+    },
+    {
+      "id": "segment-3",
+      "start": 19.1,
+      "end": 30.3,
+      "text": "So the first step is discovery: map the workflow, identify the authoritative records, and find the points where decisions disappear.",
+      "confidence": 0.9582,
+      "speaker": "Speaker 1",
+      "speaker_overlap_seconds": null
+    },
+    {
+      "id": "segment-4",
+      "start": 31.0,
+      "end": 38.4,
+      "text": "Then we can decide where automation genuinely helps instead of adding another disconnected system.",
+      "confidence": 0.9690,
+      "speaker": "Speaker 2",
+      "speaker_overlap_seconds": null
+    },
+    {
+      "id": "segment-5",
+      "start": 39.0,
+      "end": 47.2,
+      "text": "Exactly. The goal is not to add AI everywhere. It is to give people the right information and remove avoidable work.",
+      "confidence": 0.9723,
+      "speaker": "Speaker 1",
+      "speaker_overlap_seconds": null
+    }
+  ]
+}
+
